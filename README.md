@@ -41,8 +41,6 @@ npm run build
 npm run preview
 ```
 
-The production files are generated in the `dist` folder.
-
 ## Main project structure
 
 ```text
@@ -66,16 +64,5 @@ week-4-day-4-assignment/
         ├── Search.jsx
         └── NotFound.jsx
 ```
-
-## Before submitting
-
-1. Read each component and make sure you can explain what it does.
-2. Personalise the About page and project descriptions to match your actual work.
-3. Test the contact form with empty fields, an invalid email, a short message, and valid details.
-4. Test `/users`, `/users/3`, and an invalid route such as `/this-page-does-not-exist`.
-5. Test the bonus route directly with `/search?q=react`.
-6. Push the project to a GitHub repository named `week-4-day-4-assignment`.
-7. Deploy the repository to Vercel. Vercel detects Vite automatically; use `npm run build` as the build command and `dist` as the output directory.
-
 ## Author
 Mark Mukami
