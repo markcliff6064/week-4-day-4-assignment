@@ -7,12 +7,12 @@ A responsive React application built with Vite, React Router, and Tailwind CSS. 
 - Shared navigation and footer using a nested layout and `<Outlet />`.
 - Home, About, Projects, Contact, Users, dynamic User Details, Search, and 404 routes.
 
-![features home]()
-![features about]()
-![features projects]()
-![features users]()
-![features search]()
-![features contact]()
+![features home](https://github.com/markcliff6064/week-4-day-4-assignment/blob/10265dcb69c10f4ffdf2f3c1e72abfabdea5c456/Screenshot1.png)
+![features about](https://github.com/markcliff6064/week-4-day-4-assignment/blob/10265dcb69c10f4ffdf2f3c1e72abfabdea5c456/Screenshot2.png)
+![features projects](https://github.com/markcliff6064/week-4-day-4-assignment/blob/10265dcb69c10f4ffdf2f3c1e72abfabdea5c456/Screenshot3.png)
+![features users](https://github.com/markcliff6064/week-4-day-4-assignment/blob/10265dcb69c10f4ffdf2f3c1e72abfabdea5c456/Screenshot4.png)
+![features search](https://github.com/markcliff6064/week-4-day-4-assignment/blob/10265dcb69c10f4ffdf2f3c1e72abfabdea5c456/Screenshot5.png)
+![features contact](https://github.com/markcliff6064/week-4-day-4-assignment/blob/10265dcb69c10f4ffdf2f3c1e72abfabdea5c456/Screenshot6.png)
 - Active navigation links with `NavLink`.
 - User directory and profile pages using `useEffect`, `fetch`, and `useParams`.
 - Loading, request-error, and user-not-found states.
@@ -77,6 +77,5 @@ week-4-day-4-assignment/
 6. Push the project to a GitHub repository named `week-4-day-4-assignment`.
 7. Deploy the repository to Vercel. Vercel detects Vite automatically; use `npm run build` as the build command and `dist` as the output directory.
 
-## Note about the contact form
-
-This assignment intentionally uses `console.log` to demonstrate form submission. It does not send an actual email or store messages on a server.
+## Author
+Mark Mukami
